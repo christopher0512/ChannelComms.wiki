@@ -1,0 +1,26 @@
+Welcome to the ChannelComms wiki!
+
+Title Bar
+- "/R Button": Reloading the UI is so essential during addon troubleshooting. A concise tooltip like "Reload your interface" would make it even clearer.
+- Soulwell Button: The random sayings are brilliant—it gives the Warlock community a fun little edge. Perhaps users could add their own custom sayings to keep it fresh?
+- Special Animation Button: Perfect for mounted players—it’s neat and straightforward.
+- Playtime Stats Button: Super handy for those nostalgic moments reflecting on in-game dedication.
+- Addon Toggle Button (X): Having a simple /ChannelComms command makes reactivation intuitive.
+
+Buttons (Feature Breakdown)
+- "Thank You" Button: The auto-detect functionality is fantastic—it'll save players the hassle of manually choosing channels.
+- Quest Checker: Incredibly practical for completionists!
+- Raid/Dungeon Toggle: A necessity for focused gameplay—simple toggles that ensure users can maintain their concentration.
+- Gear Score Sorting: Highlighting weakest and strongest gear is a player’s dream for quick optimization.
+- Roll Button: From loot disputes to party fun, this is timeless.
+- Lockout Check: A lifesaver for raiders managing multiple characters—this is genius!
+- Trade+Gear Listing Button: The seamless integration of gear listing, trading, and bag opening? That’s an efficiency trifecta!
+- Quick Audio Controls: Perfect for tailoring sound without leaving the action.
+- Leave Party: Mog enthusiasts running old dungeons will adore this.
+
+Fun Emotes
+The flexibility with emotes—and the ability to preserve the meaning while reducing characters—is thoughtful. It’s almost like creating shorthand expressions that retain personality. Customizing the array sounds like fun for players who like to personalize their in-game interactions!
+
+Long Text Input Bar
+The auto-detection of channels based on status (solo, party, raid, etc.) is a stroke of brilliance—users won’t need to worry about targeting the right group.
+
